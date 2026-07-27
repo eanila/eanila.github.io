@@ -1,0 +1,748 @@
+<!DOCTYPE HTML>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Esther Nila | Desarrolladora Full Stack Jr</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Font Awesome (Íconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Hojas de estilo personalizadas -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Sidebar / Menú de Navegación -->
+    <section id="sidebar">
+        <div class="inner">
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#intro">
+                            <i class="fa-solid fa-house"></i> Inicio
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#one">
+                            <i class="fa-solid fa-briefcase"></i> Portafolio
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#two">
+                            <i class="fa-solid fa-user"></i> Acerca de mí
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#three">
+                            <i class="fa-solid fa-graduation-cap"></i> Educación
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#four">
+                            <i class="fa-solid fa-bolt"></i> Skills
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#five">
+                            <i class="fa-solid fa-envelope"></i> Contacto
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <div id="wrapper">
+        <!-- Intro / Hero Section -->
+        <section id="intro" class="wrapper style1 fullscreen fade-up">
+            <div class="hero-container">
+                <!-- Información Principal -->
+                <div class="hero-text">
+                    <span class="hero-tag">— DESARROLLADORA SOFTWARE · FULLSTACK JR.</span>
+
+                    <h1 class="hero-title">
+                        ESTHER<br>
+                        ALEJANDRA<br>
+                        <span class="highlight">NILA MIRANDA</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Desarrolladora Java Full Stack Jr. con sólida experiencia en gestión humana y desarrollo organizacional. Combino mi comprensión del comportamiento humano y las metodologías ágiles para crear soluciones de software colaborativo. Mi meta es consolidarme en la programación en Java para, a mediano plazo, liderar equipos de tecnología innovadores como Tech Lead.
+                    </p>
+
+                    <!-- Barra de Copiar Correo -->
+                    <div class="hero-email-bar">
+                        <div class="email-info">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span>eanila.miranda@outlook.com</span>
+                        </div>
+                        <button onclick="navigator.clipboard.writeText('eanila.miranda@outlook.com')" class="btn-copy" title="Copiar correo">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Foto y Botones de Acción -->
+                <div class="hero-image-wrapper">
+                    <img src="images/transparent.png" alt="Foto de perfil de Esther Nila" class="hero-photo" />
+
+                    <div class="hero-actions">
+                        <a href="https://github.com/eanila" target="_blank" class="button btn-social">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/esthernilamiranda/" target="_blank" class="button btn-social">
+                            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                        </a>
+                        <a href="./docs/CV-EstherNila.pdf" download="CV_Esther_Nila.pdf" class="button primary btn-cv">
+                            CV <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Portafolio (#one) - Estilo Dashboard / Cards Grid con 5 Proyectos -->
+        <section id="one" class="wrapper style3 fade-up">
+            <div class="portfolio-container">
+                
+                <!-- Encabezado de Portafolio -->
+                <div class="portfolio-header">
+                    <h2 class="portfolio-title">
+                        Proyectos
+                        <span class="portfolio-title-bar"></span>
+                    </h2>
+                    <p class="portfolio-subtitle">
+                        Una selección de aplicaciones web desarrolladas aplicando arquitectura limpia, integración con bases de datos y trabajo ágil.
+                    </p>
+                </div>
+
+                <!-- Grid de Tarjetas de Proyecto -->
+                <div class="row g-4">
+
+                    <!-- Proyecto 1: Toro Forrajero Ecommerce -->
+                    <div class="col-12 col-lg-6">
+                        <article class="project-grid-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/Forrajero logos-06 (1).png" alt="Ecommerce Torro Forrajero" class="project-img" />
+                                <span class="project-badge">Full Stack</span>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-card-title">Toro Forrajero — Ecommerce</h3>
+                                <p class="project-card-description">
+                                    Plataforma web e-commerce completa con catálogo de productos, carrito de compras dinámico y gestión de inventario orientada a reglas de negocio reales.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">Spring Boot</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Bootstrap 5</span>
+                                    <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">Scrum</span>
+                                </div>
+                                <div class="project-footer-actions">
+                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                        <i class="fa-brands fa-github"></i> Código fuente
+                                    </a>
+                                    <a href="#" class="project-link secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo Live
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 2: Hackaton Landing Page -->
+                    <div class="col-12 col-lg-6">
+                        <article class="project-grid-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/hooploop.png" alt="Hackaton Landing Page" class="project-img" />
+                                <span class="project-badge">Frontend &amp; UX</span>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-card-title">Hackatón Landing Page</h3>
+                                <p class="project-card-description">
+                                    Interfaz web interactiva diseñada para el registro de participantes en evento tecnológico. Enfocada en diseño responsivo, tiempo de carga optimizado y experiencia fluida.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Scrum</span>
+                                </div>
+                                <div class="project-footer-actions">
+                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                        <i class="fa-brands fa-github"></i> Código fuente
+                                    </a>
+                                    <a href="#" class="project-link secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo Live
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 3: API REST & Backend Services -->
+                    <div class="col-12 col-lg-6">
+                        <article class="project-grid-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/pic03.jpg" alt="API REST & Backend Services" class="project-img" />
+                                <span class="project-badge">Backend</span>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-card-title">API REST &amp; Backend Services</h3>
+                                <p class="project-card-description">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">Spring Boot</span>
+                                    <span class="tech-tag">REST API</span>
+                                </div>
+                                <div class="project-footer-actions">
+                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                        <i class="fa-brands fa-github"></i> Código fuente
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 4: Gestión Organizacional & RRHH App -->
+                    <div class="col-12 col-lg-6">
+                        <article class="project-grid-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/pic01.jpg" alt="Proximamente" class="project-img" />
+                                <span class="project-badge">Full Stack</span>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-card-title">Proximamente</h3>
+                                <p class="project-card-description">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">Java</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">SQL</span>
+                                    <span class="tech-tag">Bootstrap</span>
+                                </div>
+                                <div class="project-footer-actions">
+                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                        <i class="fa-brands fa-github"></i> Código fuente
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Proyecto 5: Dashboard Interactivo de Métricas -->
+                    <div class="col-12 col-lg-6">
+                        <article class="project-grid-card">
+                            <div class="project-img-wrapper">
+                                <img src="images/pic02.jpg" alt="Proximamente" class="project-img" />
+                                <span class="project-badge">Frontend</span>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-card-title">Proximamente</h3>
+                                <p class="project-card-description">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                                </p>
+                                <div class="project-tech-tags">
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">HTML5</span>
+                                    <span class="tech-tag">CSS3</span>
+                                    <span class="tech-tag">Bootstrap 5</span>
+                                </div>
+                                <div class="project-footer-actions">
+                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                        <i class="fa-brands fa-github"></i> Código fuente
+                                    </a>
+                                    <a href="#" class="project-link secondary">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo Live
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Acerca de Mí (#two - Estilo vCard / Dashboard) -->
+        <section id="two" class="wrapper style3 fade-up">
+            <div class="about-container">
+                
+                <!-- Encabezado de la sección -->
+                <div class="about-header">
+                    <h2 class="about-title">
+                        Acerca de mí
+                        <span class="about-title-bar"></span>
+                    </h2>
+                </div>
+
+                <!-- Bio -->
+                <div class="about-bio">
+                    <p>
+                        Desarrolladora Full Stack Jr. con trayectoria en Psicología Organizacional y Gestión del Capital Humano. Combino la resolución lógica de problemas con la comprensión del comportamiento humano y metodologías ágiles para crear soluciones de software colaborativas.
+                    </p>
+                    <p>
+                        Me formé intensivamente en <strong>Generation México (Cohorte 69)</strong> y actualmente continúo fortaleciendo mi perfil cursando la <strong>Ingeniería en Desarrollo de Software</strong>. Mi objetivo a mediano plazo es consolidarme en la tecnología Java para liderar equipos de innovación como Tech Lead e inspirar a más mujeres en la industria tech.
+                    </p>
+                </div>
+
+                <!-- Tarjetas de Estadísticas -->
+                <div class="row g-3 text-center about-stats-row">
+                    <div class="col-12 col-md-4">
+                        <div class="stat-card">
+                            <h3 class="stat-number">Bootcamp</h3>
+                            <p class="stat-label">Generation México</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="stat-card">
+                            <h3 class="stat-number">Ingeniería</h3>
+                            <p class="stat-label">En Desarrollo de Software</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="stat-card">
+                            <h3 class="stat-number">5+</h3>
+                            <p class="stat-label">Proyectos Integradores</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Subtítulo -->
+                <div class="about-subtitle-wrapper">
+                    <h3 class="about-subtitle">Lo que me define</h3>
+                </div>
+
+                <!-- Grid 2x2 Feature Cards -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div>
+                                <h4 class="feature-title">Desarrollo Full Stack</h4>
+                                <p class="feature-text">
+                                    Construcción de aplicaciones web completas utilizando Java, Spring Boot, JavaScript, HTML5, CSS3 y bases de datos relacionales.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                            <div>
+                                <h4 class="feature-title">Dominio de Lógica de Negocio</h4>
+                                <p class="feature-text">
+                                    Experiencia en Capital Humano para comprender procesos operativos reales y traducirlos en reglas de software eficientes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <h4 class="feature-title">Visión Socio-Técnica</h4>
+                                <p class="feature-text">
+                                    Aplicación de psicología para entender las necesidades del usuario final y colaborar eficazmente en equipos multidisciplinarios.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div>
+                                <h4 class="feature-title">Metodologías Ágiles</h4>
+                                <p class="feature-text">
+                                    Gestión y ejecución de proyectos bajo framework Scrum, enfocada en entregas continuas, comunicación limpia y código mantenible.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Sección Educación -->
+        <section id="three" class="wrapper style3">
+            <div class="edu-container">
+                
+                <!-- Encabezado de la Sección con la barra decorativa -->
+                <div class="edu-header">
+                    <h2 class="edu-title">
+                        Educación
+                        <span class="edu-title-bar"></span>
+                    </h2>
+                </div>
+
+                <!-- Bloque Formación Académica -->
+                <div class="edu-block">
+                    <h3 class="edu-section-subtitle">FORMACIÓN ACADÉMICA</h3>
+                    <div class="edu-grid-academic">
+                        
+                        <!-- Card 2: Generation México -->
+                        <div class="academic-card">
+                            <h4 class="academic-card-title">Bootcamp Desarrollador Java Full Stack Jr.</h4>
+                            <p class="academic-card-institution" style="text-align: right;">Generation México</p>
+                            <span class="academic-card-date" style="text-align: right;">Jun 2026 – En curso</span>
+                        </div>                    
+                        
+                        <!-- Card 1: UVEG -->
+                        <div class="academic-card">
+                            <h4 class="academic-card-title">Ingeniería en Desarrollo de Software</h4>
+                            <p class="academic-card-institution" style="text-align: right;">UVEG · Universidad Virtual del Estado de Guanajuato</p>
+                            <span class="academic-card-date" style="text-align: right;">Ago 2025 – En curso</span>
+                        </div>
+
+                        <!-- Card 3: IPN -->
+                        <div class="academic-card">
+                            <h4 class="academic-card-title">Licenciatura en Psicología</h4><br>
+                            <p class="academic-card-institution" style="text-align: right;">IPN · Instituto Politécnico Nacional <br> Cédula Profesional: 12514604</p>
+                            <span class="academic-card-date" style="text-align: right;">2014 – 2019</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Bloque Certificados (6 Tarjetas) -->
+                <div class="edu-block">
+                    <h3 class="edu-section-subtitle">CERTIFICADOS</h3>
+                    <div class="edu-grid-certs">
+
+                        <!-- Certificado 1 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/JAVA.png" alt="Certificado Accenture Java" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Introducción a Java</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/JAVA.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Certificado 2 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/DOMINANDO EL PROMPTING.png" alt="Certificado Dominando el Prompting" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Dominando el prompting</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/DOMINANDO EL PROMPTING.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Certificado 3 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/MACHINE LEARNING.png" alt="Certificado Scrum" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Inteligencia Artificial y Machine Learning</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/MACHINE LEARNING.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Certificado 4 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/IA GENERATIVA.png" alt="Certificado Git" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Introducción a la IA Generativa</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/IA GENERATIVA.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Certificado 5 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/VISION 360 IA.png" alt="Certificado JavaScript" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Una visión 360° de la IA Generativa</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/VISION 360 IA.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+
+                        <!-- Certificado 6 -->
+                        <div class="cert-card">
+                            <div class="cert-img-wrapper">
+                                <img src="images/USO RESPONSABLE IA.png" alt="Certificado Bases de Datos" class="cert-img">
+                            </div>
+                            <div class="cert-body">
+                                <h5 class="cert-title">Uso responsable de la IA Generativa</h5>
+                                <p class="cert-issuer">Accenture · Learning to Earning</p>
+                                <span class="cert-badge">2026</span>
+                                <a href="images/USO RESPONSABLE IA.png" target="_blank" rel="noopener noreferrer" class="cert-link" style="text-align: right;">Ver certificado ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Skills (id="four") -->
+        <section id="four" class="wrapper style3 text-white">
+            <div class="inner container my-4">
+
+                <!-- Encabezado de la Sección -->
+                <div class="mb-5 text-start">
+                    <h2 class="display-5 fw-bold text-white mb-2 position-relative d-inline-block">
+                        Skills
+                    </h2>
+                    <div class="skills-title-bar rounded"></div>
+                </div>
+
+                <!-- STACK TECNOLÓGICO -->
+                <div class="mb-5">
+                    <h3 class="h6 fw-bold text-uppercase text-white-50 tracking-wider mb-4">
+                        STACK TECNOLÓGICO
+                    </h3>
+
+                    <!-- Grid 3 Columnas (Responsive) -->
+                    <div class="row g-4 mb-4">
+                        
+                        <!-- Frontend -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card bg-secondary bg-opacity-10 border border-secondary border-opacity-25 rounded-4 h-100 p-3">
+                                <div class="card-body">
+                                    <h4 class="card-title h6 fw-bold text-uppercase mb-4 tech-category-title">FRONTEND</h4>
+                                    <ul class="list-group list-group-flush bg-transparent">
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-html5 icon-html"></i> HTML5
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-css3-alt icon-css"></i> CSS3
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-js icon-js"></i> JavaScript
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-0 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-bootstrap icon-bootstrap"></i> Bootstrap
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Backend -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card bg-secondary bg-opacity-10 border border-secondary border-opacity-25 rounded-4 h-100 p-3">
+                                <div class="card-body">
+                                    <h4 class="card-title h6 fw-bold text-uppercase mb-4 tech-category-title">BACKEND</h4>
+                                    <ul class="list-group list-group-flush bg-transparent">
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-java icon-java"></i> Java
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-solid fa-leaf icon-spring"></i> Spring Boot
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-solid fa-shield-halved icon-spring"></i> Spring Security
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-0 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-solid fa-database icon-mysql"></i> MySQL
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Herramientas -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card bg-secondary bg-opacity-10 border border-secondary border-opacity-25 rounded-4 h-100 p-3">
+                                <div class="card-body">
+                                    <h4 class="card-title h6 fw-bold text-uppercase mb-4 tech-category-title">HERRAMIENTAS</h4>
+                                    <ul class="list-group list-group-flush bg-transparent">
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-git-alt icon-git"></i> Git
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-brands fa-github icon-github"></i> GitHub
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-solid fa-code icon-vscode"></i> VS Code
+                                        </li>
+                                        <li class="list-group-item bg-transparent text-white border-0 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="fa-solid fa-cubes icon-intellij"></i> IntelliJ IDEA
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Card Aprendiendo -->
+                    <div class="card bg-secondary bg-opacity-10 border border-secondary border-opacity-25 rounded-4 p-4 text-center">
+                        <h4 class="h6 fw-bold text-uppercase mb-1 tech-category-title text-white">CONSTANTEMENTE APRENDIENDO NUEVAS TECNOLOGÍAS</h4>
+                        <p class="fst-italic text-white-50 small mb-3">Actualmente profundizando en:</p>
+                        <div class="d-flex justify-content-center flex-wrap gap-4 text-white">
+                            <span class="d-inline-flex align-items-center gap-2 text-white">
+                                <i class="fa-solid fa-chart-column icon-powerbi"></i> Power BI
+                            </span>
+                            <span class="d-inline-flex align-items-center gap-2 text-white">
+                                <i class="fa-solid fa-diagram-project icon-agile"></i> Metodologías Ágiles
+                            </span>
+                            <span class="d-inline-flex align-items-center gap-2 text-white">
+                                <i class="fa-solid fa-chart-line icon-data"></i> Análisis de Datos
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOFT SKILLS -->
+                <div>
+                    <h3 class="h5 fw-bold text-uppercase text-white-50 tracking-wider mb-3 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-brain soft-brain-icon"></i> SOFT SKILLS
+                    </h3>
+                    <div class="d-flex flex-wrap gap-3">
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-chess"></i> PENSAMIENTO ESTRATÉGICO
+                        </span>
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-hand-holding-heart"></i> ACTITUD DE SERVICIO
+                        </span>
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-seedling"></i> MENTALIDAD DE CRECIMIENTO
+                        </span>
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-magnifying-glass"></i> ORIENTACIÓN AL DETALLE
+                        </span>
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-user-check"></i> RESPONSABILIDAD PERSONAL
+                        </span>
+                        <span class="badge soft-tag-transparent p-3 rounded-3 fw-bold text-wrap text-start d-inline-flex align-items-center gap-2">
+                            <i class="fa-solid fa-briefcase"></i> ÉTICA DE TRABAJO
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="five" class="wrapper style3 py-5">
+            <div class="container py-4">
+                
+                <!-- Título Principal de la Sección -->
+                <div class="contact-header mb-5">
+                    <h2 class="contact-title">Contacto</h2>
+                    <span class="contact-title-bar"></span>
+                </div>
+
+                <div class="row g-5">
+                    <!-- Columna Izquierda: Información de Contacto -->
+                    <div class="col-lg-5">
+                        <h3 class="h6 fw-bold text-uppercase tracking-wider contact-subtitle mb-4">
+                            INFORMACIÓN
+                        </h3>
+                        
+                        <div class="d-flex flex-column gap-3 mb-4">
+                            <div class="contact-card p-3 rounded-3 d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-envelope contact-icon"></i>
+                                <a href="mailto:eanila.miranda@gmail.com" class="text-white text-decoration-none contact-link">
+                                    eanila.miranda@gmail.com
+                                </a>
+                            </div>
+
+                            <div class="contact-card p-3 rounded-3 d-flex align-items-center gap-3">
+                                <i class="fa-solid fa-location-dot contact-icon"></i>
+                                <span class="text-white">Ciudad de México, México</span>
+                            </div>
+                        </div>
+
+                        <!-- Botones de Redes -->
+                        <div class="d-flex flex-column gap-3">
+                            <a href="https://github.com" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
+                                <span><i class="fa-brands fa-github me-2"></i> GITHUB</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square small opacity-75"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
+                                <span><i class="fa-brands fa-linkedin me-2"></i> LINKEDIN</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square small opacity-75"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Formulario de Proyecto con Formspree -->
+                    <div class="col-lg-7">
+                        <h3 class="h6 fw-bold text-uppercase tracking-wider contact-subtitle mb-4">
+                            ¿TIENES UN PROYECTO?
+                        </h3>
+                        
+                        <form action="https://formspree.io/f/mojgylww" method="POST" class="d-flex flex-column gap-4">
+                            <div class="form-group">
+                                <label for="nombre" class="form-label text-uppercase small text-white-50 fw-bold">NOMBRE</label>
+                                <input type="text" id="nombre" name="name" class="form-control custom-input" placeholder="Tu nombre" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label text-uppercase small text-white-50 fw-bold">CORREO ELECTRÓNICO</label>
+                                <input type="email" id="email" name="email" class="form-control custom-input" placeholder="tu@correo.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje" class="form-label text-uppercase small text-white-50 fw-bold">CUÉNTAME TU PROYECTO</label>
+                                <textarea id="mensaje" name="message" rows="4" class="form-control custom-input" placeholder="¿Qué quieres construir?" required></textarea>
+                            </div>
+
+                            <div>
+                                <button type="submit" class="btn soft-tag-transparent border-0 d-inline-flex align-items-center gap-2 px-4">
+                                    ENVIAR <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="wrapper style3 text-white site-footer py-4 border-top border-secondary border-opacity-25">
+        <div class="container d-flex justify-content-between align-items-center">
+            <!-- Copyright y Ubicación -->
+            <p class="mb-0 small text-white-50 text-uppercase tracking-wider">
+                &copy; 2026 ESTHER ALEJANDRA NILA MIRANDA · CIUDAD DE MÉXICO
+            </p>
+
+            <!-- Botón Volver Arriba -->
+            <a href="#intro" class="back-to-top text-uppercase text-decoration-underline text-white fw-bold small">
+                VOLVER ARRIBA ↗
+            </a>
+        </div>
+    </footer>
+
+    <!-- Script de Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="portafolio.js"></script>
+</body>
+</html>
