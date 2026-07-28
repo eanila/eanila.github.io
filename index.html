@@ -8,12 +8,13 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <!-- Font Awesome (Íconos) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <!-- Hojas de estilo personalizadas -->
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- Sidebar / Menú de Navegación -->
+    <!-- Sidebar / Menú de Navegación -->
     <section id="sidebar">
         <div class="inner">
             <nav>
@@ -76,9 +77,9 @@
                     <div class="hero-email-bar">
                         <div class="email-info">
                             <i class="fa-regular fa-envelope"></i>
-                            <span>eanila.miranda@outlook.com</span>
+                            <span id="email-text">eanila.miranda@outlook.com</span>
                         </div>
-                        <button onclick="navigator.clipboard.writeText('eanila.miranda@outlook.com')" class="btn-copy" title="Copiar correo">
+                        <button id="btn-copy-email" class="btn-copy" title="Copiar correo">
                             <i class="fa-regular fa-copy"></i>
                         </button>
                     </div>
@@ -120,7 +121,6 @@
 
                 <!-- Grid de Tarjetas de Proyecto -->
                 <div class="row g-4">
-
                     <!-- Proyecto 1: Toro Forrajero Ecommerce -->
                     <div class="col-12 col-lg-6">
                         <article class="project-grid-card">
@@ -130,8 +130,8 @@
                             </div>
                             <div class="project-content">
                                 <h3 class="project-card-title">Toro Forrajero — Ecommerce</h3>
-                                <p class="project-card-description">
-                                    Plataforma web e-commerce completa con catálogo de productos, carrito de compras dinámico y gestión de inventario orientada a reglas de negocio reales.
+                                <p class="project-card-description" style="text-align: justify">
+                                    El Toro Forrajero es una plataforma web intuitiva y de alto rendimiento que actúa como un ecosistema digital bilateral. Nuestro objetivo es conectar de manera directa a los proveedores de insumos pecuarios con productores, zootecnistas y pequeños negocios de distribución, eliminando barreras comerciales. <br>              Nuestro catálogo y logística se concentra en cuatro especies clave:<br> 🐄 Bovinos | 🐖 Porcinos | 🐎 Equinos | 🐓 Aves de Corral
                                 </p>
                                 <div class="project-tech-tags">
                                     <span class="tech-tag">Java</span>
@@ -139,10 +139,11 @@
                                     <span class="tech-tag">JavaScript</span>
                                     <span class="tech-tag">Bootstrap 5</span>
                                     <span class="tech-tag">MySQL</span>
+                                    <span class="tech-tag">GitHub</span>
                                     <span class="tech-tag">Scrum</span>
                                 </div>
                                 <div class="project-footer-actions">
-                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                    <a href="https://github.com/D-a-v-i-d-Vargas/Toro-Forrajero-Ecommerce" target="_blank" class="project-link primary">
                                         <i class="fa-brands fa-github"></i> Código fuente
                                     </a>
                                     <a href="#" class="project-link secondary">
@@ -152,7 +153,6 @@
                             </div>
                         </article>
                     </div>
-
                     <!-- Proyecto 2: Hackaton Landing Page -->
                     <div class="col-12 col-lg-6">
                         <article class="project-grid-card">
@@ -161,18 +161,19 @@
                                 <span class="project-badge">Frontend &amp; UX</span>
                             </div>
                             <div class="project-content">
-                                <h3 class="project-card-title">Hackatón Landing Page</h3>
-                                <p class="project-card-description">
-                                    Interfaz web interactiva diseñada para el registro de participantes en evento tecnológico. Enfocada en diseño responsivo, tiempo de carga optimizado y experiencia fluida.
+                                <h3 class="project-card-title">Hackatón Landing Page — HoopLoop</h3>
+                                <p class="project-card-description" style="text-align: justify">
+                                    HoopLoop es una plataforma web intuitiva y de alto rendimiento que actúa como un ecosistema digital bilateral. Nuestro objetivo es conectar de manera directa a los proveedores de equipamiento deportivo con jugadores, aficionados y coleccionistas, eliminando barreras comerciales. <br> Nuestro catálogo y stock se concentra en tres categorías clave: <br> 🧢 Gorras | 👕 Jerseys | 👟 Tenis
                                 </p>
                                 <div class="project-tech-tags">
                                     <span class="tech-tag">HTML5</span>
                                     <span class="tech-tag">CSS3</span>
                                     <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">GitHub</span>
                                     <span class="tech-tag">Scrum</span>
                                 </div>
                                 <div class="project-footer-actions">
-                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
+                                    <a href="https://github.com/ericperucho12-netizen/landing_basquetbol" target="_blank" class="project-link primary">
                                         <i class="fa-brands fa-github"></i> Código fuente
                                     </a>
                                     <a href="#" class="project-link secondary">
@@ -182,90 +183,34 @@
                             </div>
                         </article>
                     </div>
-
-                    <!-- Proyecto 3: API REST & Backend Services -->
+                    <!-- Proyecto 3: -->
                     <div class="col-12 col-lg-6">
                         <article class="project-grid-card">
                             <div class="project-img-wrapper">
-                                <img src="images/pic03.jpg" alt="API REST & Backend Services" class="project-img" />
-                                <span class="project-badge">Backend</span>
+                                <img src="images/pic03.jpg" alt="Hackaton2" class="project-img" />
+                                <span class="project-badge badge-in-progress">
+                                    <i class="fa-solid fa-gear spin-icon"></i> En Desarrollo
+                                </span>
                             </div>
                             <div class="project-content">
-                                <h3 class="project-card-title">API REST &amp; Backend Services</h3>
-                                <p class="project-card-description">
-                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                                <h3 class="project-card-title">Hackatón</h3>
+                                <p class="project-card-description" style="text-align: justify">
+                                    Aplicación de consola en Java orientada a objetos para la gestión eficiente de una agenda telefónica. Permite crear contactos definiendo nombre y teléfono, validar duplicados mediante comparación de nombres, listar la agenda, buscar teléfonos por nombre y eliminar registros. Cuenta con capacidad fija o personalizable, notificando al usuario si la agenda está llena o cuántos espacios libres quedan disponibles.
                                 </p>
                                 <div class="project-tech-tags">
                                     <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">Spring Boot</span>
-                                    <span class="tech-tag">REST API</span>
+                                    <span class="tech-tag">Programación Orientada a Objetos</span>
+                                    <span class="tech-tag">GitHub</span>
+                                    <span class="tech-tag">Scrum</span>
                                 </div>
                                 <div class="project-footer-actions">
-                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
-                                        <i class="fa-brands fa-github"></i> Código fuente
-                                    </a>
+                                    <span class="in-progress-text">
+                                        <i class="fa-solid fa-code"></i> Construyendo actualmente...
+                                    </span>
                                 </div>
                             </div>
                         </article>
                     </div>
-
-                    <!-- Proyecto 4: Gestión Organizacional & RRHH App -->
-                    <div class="col-12 col-lg-6">
-                        <article class="project-grid-card">
-                            <div class="project-img-wrapper">
-                                <img src="images/pic01.jpg" alt="Proximamente" class="project-img" />
-                                <span class="project-badge">Full Stack</span>
-                            </div>
-                            <div class="project-content">
-                                <h3 class="project-card-title">Proximamente</h3>
-                                <p class="project-card-description">
-                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                                </p>
-                                <div class="project-tech-tags">
-                                    <span class="tech-tag">Java</span>
-                                    <span class="tech-tag">JavaScript</span>
-                                    <span class="tech-tag">SQL</span>
-                                    <span class="tech-tag">Bootstrap</span>
-                                </div>
-                                <div class="project-footer-actions">
-                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
-                                        <i class="fa-brands fa-github"></i> Código fuente
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!-- Proyecto 5: Dashboard Interactivo de Métricas -->
-                    <div class="col-12 col-lg-6">
-                        <article class="project-grid-card">
-                            <div class="project-img-wrapper">
-                                <img src="images/pic02.jpg" alt="Proximamente" class="project-img" />
-                                <span class="project-badge">Frontend</span>
-                            </div>
-                            <div class="project-content">
-                                <h3 class="project-card-title">Proximamente</h3>
-                                <p class="project-card-description">
-                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                                </p>
-                                <div class="project-tech-tags">
-                                    <span class="tech-tag">JavaScript</span>
-                                    <span class="tech-tag">HTML5</span>
-                                    <span class="tech-tag">CSS3</span>
-                                    <span class="tech-tag">Bootstrap 5</span>
-                                </div>
-                                <div class="project-footer-actions">
-                                    <a href="https://github.com/eanila" target="_blank" class="project-link primary">
-                                        <i class="fa-brands fa-github"></i> Código fuente
-                                    </a>
-                                    <a href="#" class="project-link secondary">
-                                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo Live
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
                 </div>
             </div>
         </section>
@@ -296,20 +241,20 @@
                 <div class="row g-3 text-center about-stats-row">
                     <div class="col-12 col-md-4">
                         <div class="stat-card">
-                            <h3 class="stat-number">Bootcamp</h3>
+                            <h3 class="stat-number">Desarrolladora Full Stack</h3>
                             <p class="stat-label">Generation México</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-4">
                         <div class="stat-card">
                             <h3 class="stat-number">Ingeniería</h3>
-                            <p class="stat-label">En Desarrollo de Software</p>
+                            <p class="stat-label"><br>En Desarrollo <br> de Software</p>
                         </div>
                     </div>
                     <div class="col-12 col-md-4">
                         <div class="stat-card">
                             <h3 class="stat-number">5+</h3>
-                            <p class="stat-label">Proyectos Integradores</p>
+                            <p class="stat-label"><br>Proyectos<br>Integradores</p>
                         </div>
                     </div>
                 </div>
@@ -371,7 +316,7 @@
                             <div>
                                 <h4 class="feature-title">Metodologías Ágiles</h4>
                                 <p class="feature-text">
-                                    Gestión y ejecución de proyectos bajo framework Scrum, enfocada en entregas continuas, comunicación limpia y código mantenible.
+                                    Gestión y ejecución de proyectos bajo marco de trabajo Scrum, enfocada en entregas continuas, comunicación limpia y desarrollo de código mantenible.
                                 </p>
                             </div>
                         </div>
@@ -380,6 +325,7 @@
 
             </div>
         </section>
+
         <!-- Sección Educación -->
         <section id="three" class="wrapper style3">
             <div class="edu-container">
@@ -565,10 +511,10 @@
                                             <i class="fa-solid fa-leaf icon-spring"></i> Spring Boot
                                         </li>
                                         <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
-                                            <i class="fa-solid fa-shield-halved icon-spring"></i> Spring Security
+                                            <i class="fa-solid fa-arrows-rotate icon-spring text-white"></i> RESTful APIs 
                                         </li>
-                                        <li class="list-group-item bg-transparent text-white border-0 d-flex align-items-center gap-3 py-2 px-0">
-                                            <i class="fa-solid fa-database icon-mysql"></i> MySQL
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="devicon-mysql-plain colored" style="font-size: 1.2rem;"></i> MySQL
                                         </li>
                                     </ul>
                                 </div>
@@ -590,8 +536,8 @@
                                         <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
                                             <i class="fa-solid fa-code icon-vscode"></i> VS Code
                                         </li>
-                                        <li class="list-group-item bg-transparent text-white border-0 d-flex align-items-center gap-3 py-2 px-0">
-                                            <i class="fa-solid fa-cubes icon-intellij"></i> IntelliJ IDEA
+                                        <li class="list-group-item bg-transparent text-white border-bottom border-secondary border-opacity-25 d-flex align-items-center gap-3 py-2 px-0">
+                                            <i class="devicon-intellij-plain colored" style="font-size: 1.2rem;"></i> IntelliJ IDEA
                                         </li>
                                     </ul>
                                 </div>
@@ -601,18 +547,23 @@
                     </div>
 
                     <!-- Card Aprendiendo -->
-                    <div class="card bg-secondary bg-opacity-10 border border-secondary border-opacity-25 rounded-4 p-4 text-center">
-                        <h4 class="h6 fw-bold text-uppercase mb-1 tech-category-title text-white">CONSTANTEMENTE APRENDIENDO NUEVAS TECNOLOGÍAS</h4>
-                        <p class="fst-italic text-white-50 small mb-3">Actualmente profundizando en:</p>
-                        <div class="d-flex justify-content-center flex-wrap gap-4 text-white">
-                            <span class="d-inline-flex align-items-center gap-2 text-white">
-                                <i class="fa-solid fa-chart-column icon-powerbi"></i> Power BI
+                    <div class="card bg-transparent text-white border border-secondary border-opacity-25 rounded-4 p-4 text-center my-4">
+                        <h6 class="fw-bold text-uppercase mb-1" style="letter-spacing: 1px;">
+                            Constantemente aprendiendo nuevas tecnologías
+                        </h6>
+                        <p class="fst-italic text-white-50 small mb-3">
+                            Actualmente profundizando en:
+                        </p>
+
+                        <div class="d-flex justify-content-center align-items-center flex-wrap gap-4 text-white">
+                            <span class="d-inline-flex align-items-center gap-2">
+                                <i class="fa-solid fa-chart-column" style="color: #F2C811;"></i> Power BI
                             </span>
-                            <span class="d-inline-flex align-items-center gap-2 text-white">
-                                <i class="fa-solid fa-diagram-project icon-agile"></i> Metodologías Ágiles
+                            <span class="d-inline-flex align-items-center gap-2">
+                                <i class="fa-solid fa-diagram-project" style= "color: #F2C811;"></i> Metodologías Ágiles
                             </span>
-                            <span class="d-inline-flex align-items-center gap-2 text-white">
-                                <i class="fa-solid fa-chart-line icon-data"></i> Análisis de Datos
+                            <span class="d-inline-flex align-items-center gap-2">
+                                <i class="fa-solid fa-chart-line" style="color: #F2C811;"></i> Análisis de Datos
                             </span>
                         </div>
                     </div>
@@ -680,11 +631,11 @@
 
                         <!-- Botones de Redes -->
                         <div class="d-flex flex-column gap-3">
-                            <a href="https://github.com" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
+                            <a href="https://github.com/eanila" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
                                 <span><i class="fa-brands fa-github me-2"></i> GITHUB</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square small opacity-75"></i>
                             </a>
-                            <a href="https://linkedin.com" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
+                            <a href="https://www.linkedin.com/in/esthernilamiranda/" target="_blank" class="btn soft-tag-transparent d-flex align-items-center justify-content-between w-100">
                                 <span><i class="fa-brands fa-linkedin me-2"></i> LINKEDIN</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square small opacity-75"></i>
                             </a>
@@ -697,7 +648,7 @@
                             ¿TIENES UN PROYECTO?
                         </h3>
                         
-                        <form action="https://formspree.io/f/mojgylww" method="POST" class="d-flex flex-column gap-4">
+                        <form id="contact-form" action="https://formspree.io/f/mojgylww" method="POST" class="d-flex flex-column gap-4">
                             <div class="form-group">
                                 <label for="nombre" class="form-label text-uppercase small text-white-50 fw-bold">NOMBRE</label>
                                 <input type="text" id="nombre" name="name" class="form-control custom-input" placeholder="Tu nombre" required>
@@ -714,11 +665,14 @@
                             </div>
 
                             <div>
-                                <button type="submit" class="btn soft-tag-transparent border-0 d-inline-flex align-items-center gap-2 px-4">
+                                <button type="submit" id="btn-submit" class="btn soft-tag-transparent border-0 d-inline-flex align-items-center gap-2 px-4">
                                     ENVIAR <i class="fa-solid fa-arrow-right"></i>
                                 </button>
                             </div>
                         </form>
+
+                        <!-- Elemento para mostrar mensajes de estado al enviar -->
+                        <div id="form-feedback" class="mt-3 text-center" style="display: none;"></div>
                     </div>
 
                 </div>

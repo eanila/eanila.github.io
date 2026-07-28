@@ -1,8 +1,37 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700;900&display=swap');
 
 /* ==========================================================================
-   1. RESET Y BASE
+   1. VARIABLES, RESET Y BASE
    ========================================================================== */
+
+:root {
+    /* Paleta de Colores Principal */
+    --bg-primary: #3d169e;
+    --bg-secondary: #722251;
+    --bg-tertiary: #4f1b42;
+    --bg-accent-dark: #531741;
+    --sidebar-bg: #7a255b;
+    
+    /* Colores Temáticos / Acentos */
+    --accent-emerald: #10b981;
+    --accent-emerald-light: #6ee7b7;
+    --accent-pink: #f3c3e8;
+    --accent-selection: #ff5e99;
+    --text-white: #ffffff;
+    --text-muted: rgba(255, 255, 255, 0.7);
+    --text-sidebar: #f3e5f2;
+
+    /* Superficies Glassmorphism y Bordes */
+    --glass-bg: rgba(255, 255, 255, 0.04);
+    --glass-bg-hover: rgba(255, 255, 255, 0.15);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-hover: rgba(255, 255, 255, 0.25);
+    
+    /* Tipografía y Transiciones */
+    --font-main: 'Lato', sans-serif;
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+}
 
 *, *::before, *::after {
     box-sizing: border-box;
@@ -11,11 +40,10 @@
 }
 
 body {
-    font-family: 'Lato', sans-serif;
-    color: #ffffff;
+    font-family: var(--font-main);
+    color: var(--text-white);
     overflow-x: hidden;
 }
-
 
 div { 
     word-break: break-word; 
@@ -27,7 +55,7 @@ img {
 }
 
 a {
-    transition: opacity 0.2s ease, color 0.2s ease;
+    transition: opacity var(--transition-fast), color var(--transition-fast);
     text-decoration: none;
 }
 
@@ -36,8 +64,8 @@ a:hover {
 }
 
 ::selection { 
-    background: #ff5e99; 
-    color: #ffffff; 
+    background: var(--accent-selection); 
+    color: var(--text-white); 
 }
 
 /* ==========================================================================
@@ -48,16 +76,10 @@ a:hover {
     margin-left: 18em;
 }
 
-.wrapper.style1 {
-    background-color: #3d169e;
-}
-
-.wrapper.style2 {
-    background-color: #722251;
-}
-
-.wrapper.style3 {
-    background-color: #4f1b42;
+.wrapper.style1 { background-color: var(--bg-primary); }
+.wrapper.style2 { background-color: var(--bg-secondary); }
+.wrapper.style3 { 
+    background-color: var(--bg-tertiary);
     padding: 4rem 2rem;
 }
 
@@ -66,18 +88,18 @@ a:hover {
     background-color: transparent;
     border: 1px solid rgba(255, 255, 255, 0.3);
     border-radius: 3em;
-    color: #ffffff !important;
+    color: var(--text-white) !important;
     font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.2em;
     padding: 0.8em 2.5em;
     text-transform: uppercase;
-    transition: background-color 0.3s ease, border-color 0.3s ease;
+    transition: background-color var(--transition-normal), border-color var(--transition-normal);
 }
 
 .button:hover {
-    background-color: rgba(255, 255, 255, 0.15);
-    border-color: #ffffff;
+    background-color: var(--glass-bg-hover);
+    border-color: var(--text-white);
     opacity: 1;
 }
 
@@ -87,7 +109,7 @@ a:hover {
 
 #sidebar {
     padding: 2.5em 2.5em 0.5em 2.5em;
-    background: #7a255b;
+    background: var(--sidebar-bg);
     cursor: default;
     height: 100vh;
     left: 0;
@@ -105,7 +127,6 @@ a:hover {
     flex-direction: column;
     justify-content: center;
     min-height: 100%;
-    opacity: 1;
     width: 100%;
     transition: opacity 1s ease;
 }
@@ -118,7 +139,6 @@ a:hover {
 
 #sidebar nav > ul > li {
     margin: 1.5em 0 0 0;
-    opacity: 1;
     padding: 0;
     position: relative;
     transform: translateY(0);
@@ -132,7 +152,7 @@ a:hover {
 #sidebar nav a {
     font-size: 0.75em;
     font-weight: 700;
-    color: #f3e5f2; 
+    color: var(--text-sidebar); 
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -161,17 +181,14 @@ a:hover {
 
 #sidebar nav a::after {
     background-image: linear-gradient(to right, #531a3e, #b74e91);
-    transition: max-width 0.2s ease;
+    transition: max-width var(--transition-fast);
     max-width: 0;
 }
 
-#sidebar nav a:hover {
-    color: #ffffff;
-    opacity: 1;
-}
-
+#sidebar nav a:hover,
 #sidebar nav a.active {
-    color: #ffffff;
+    color: var(--text-white);
+    opacity: 1;
 }
 
 #sidebar nav a.active::after {
@@ -186,10 +203,7 @@ a:hover {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background-image: url('images/FondoLinkedin.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background: url('images/FondoLinkedin.png') center/cover no-repeat;
 }
 
 .hero-container {
@@ -221,12 +235,12 @@ a:hover {
     font-weight: 900;
     line-height: 1.1;
     margin: 0 0 1.5rem 0;
-    color: #ffffff;
+    color: var(--text-white);
     letter-spacing: 0.05em;
 }
 
 .highlight {
-    color: #f3c3e8;
+    color: var(--accent-pink);
 }
 
 .hero-description {
@@ -261,7 +275,6 @@ a:hover {
 .hero-email-bar .btn-copy {
     background: none;
     border: none;
-    box-shadow: none;
     color: inherit;
     cursor: pointer;
     padding: 0;
@@ -290,35 +303,31 @@ a:hover {
     gap: 0.75rem;
 }
 
-.btn-social {
-    border-radius: 50px;
-    padding: 0 1.5em;
-    height: 2.75em;
-    line-height: 2.75em;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
+.btn-social,
 .btn-cv {
     border-radius: 50px;
     padding: 0 1.5em;
     height: 2.75em;
     line-height: 2.75em;
-    text-decoration: none;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    background-color: #10b981;
-    border-color: #10b981;
-    color: #ffffff;
+}
+
+.btn-social {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-white);
+}
+
+.btn-cv {
+    background-color: var(--accent-emerald);
+    border: 1px solid var(--accent-emerald);
+    color: var(--text-white);
 }
 
 /* ==========================================================================
-   5. SECCIÓN PORTAFOLIO (#ONE - ESTILO DASHBOARD GRID)
+   5. SECCIÓN PORTAFOLIO (#ONE - DASHBOARD GRID)
    ========================================================================== */
 
 #one {
@@ -326,29 +335,40 @@ a:hover {
     padding: 5rem 3rem;
 }
 
-.portfolio-container {
+.portfolio-container,
+.edu-container {
     max-width: 1200px;
     margin: 0 auto;
 }
 
-.portfolio-header {
+.portfolio-header,
+.about-header,
+.edu-header,
+.contact-header {
     margin-bottom: 3rem;
 }
 
-.portfolio-title {
+.portfolio-title,
+.about-title,
+.edu-title,
+.contact-title {
     font-size: 2.2rem;
     font-weight: 800;
-    color: #ffffff;
+    color: var(--text-white);
     margin-bottom: 0.5rem;
     display: inline-block;
     position: relative;
 }
 
-.portfolio-title-bar {
+.portfolio-title-bar,
+.about-title-bar,
+.edu-title-bar,
+.skills-title-bar,
+.contact-title-bar {
     display: block;
     width: 40px;
     height: 4px;
-    background: #10b981;
+    background: var(--accent-emerald);
     border-radius: 2px;
     margin-top: 8px;
 }
@@ -359,21 +379,20 @@ a:hover {
     margin-top: 0.8rem;
 }
 
-/* Tarjeta del Proyecto */
 .project-grid-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
     border-radius: 20px;
     overflow: hidden;
     height: 100%;
     display: flex;
     flex-direction: column;
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    transition: transform var(--transition-normal), border-color var(--transition-normal), box-shadow var(--transition-normal);
 }
 
 .project-grid-card:hover {
     transform: translateY(-6px);
-    border-color: rgba(255, 255, 255, 0.25);
+    border-color: var(--glass-border-hover);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
 }
 
@@ -399,8 +418,8 @@ a:hover {
     top: 1rem;
     right: 1rem;
     background: rgba(16, 185, 129, 0.2);
-    border: 1px solid #10b981;
-    color: #6ee7b7;
+    border: 1px solid var(--accent-emerald);
+    color: var(--accent-emerald-light);
     font-size: 0.75rem;
     font-weight: 700;
     padding: 0.3rem 0.8rem;
@@ -419,7 +438,7 @@ a:hover {
 .project-card-title {
     font-size: 1.35rem;
     font-weight: 700;
-    color: #ffffff;
+    color: var(--text-white);
     margin-bottom: 0.8rem;
 }
 
@@ -440,7 +459,7 @@ a:hover {
 
 .tech-tag {
     background: rgba(255, 255, 255, 0.08);
-    color: #f3c3e8;
+    color: var(--accent-pink);
     font-size: 0.75rem;
     font-weight: 600;
     padding: 0.3rem 0.7rem;
@@ -451,7 +470,7 @@ a:hover {
 .project-footer-actions {
     display: flex;
     gap: 1rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid var(--glass-border);
     padding-top: 1.2rem;
 }
 
@@ -463,59 +482,26 @@ a:hover {
     gap: 0.4rem;
 }
 
-.project-link.primary {
-    color: #ffffff;
-}
-
-.project-link.primary:hover {
-    color: #f3c3e8;
-}
-
-.project-link.secondary {
-    color: #10b981;
-}
-
-.project-link.secondary:hover {
-    color: #6ee7b7;
-}
+.project-link.primary { color: var(--text-white); }
+.project-link.primary:hover { color: var(--accent-pink); }
+.project-link.secondary { color: var(--accent-emerald); }
+.project-link.secondary:hover { color: var(--accent-emerald-light); }
 
 /* ==========================================================================
-   6. SECCIÓN ACERCA DE MÍ (#TWO - ESTILO VCARD)
+   6. SECCIÓN ACERCA DE MÍ (#TWO - VCARD)
    ========================================================================== */
 
 #two {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background-color: #531741;
+    background-color: var(--bg-accent-dark);
 }
 
 .about-container {
     max-width: 900px;
     margin: 0 auto;
     padding: 2rem 1rem;
-}
-
-.about-header {
-    margin-bottom: 2rem;
-}
-
-.about-title {
-    font-size: 2.2rem;
-    font-weight: 800;
-    color: #ffffff;
-    margin-bottom: 0.5rem;
-    display: inline-block;
-    position: relative;
-}
-
-.about-title-bar {
-    display: block;
-    width: 40px;
-    height: 4px;
-    background: #10b981;
-    border-radius: 2px;
-    margin-top: 8px;
 }
 
 .about-bio {
@@ -525,27 +511,25 @@ a:hover {
     margin-bottom: 2.5rem;
 }
 
-.about-bio p {
-    margin-bottom: 1rem;
-}
+.about-bio p { margin-bottom: 1rem; }
+.about-bio p:last-child { margin-bottom: 0; }
 
-.about-bio p:last-child {
-    margin-bottom: 0;
-}
+.about-stats-row { margin-bottom: 3rem; }
 
-.about-stats-row {
-    margin-bottom: 3rem;
+.stat-card,
+.feature-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    transition: transform var(--transition-normal), border-color var(--transition-normal);
 }
 
 .stat-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 16px;
     padding: 1.5rem 1rem;
-    transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
-.stat-card:hover {
+.stat-card:hover,
+.feature-card:hover {
     transform: translateY(-4px);
     border-color: rgba(255, 255, 255, 0.2);
 }
@@ -553,7 +537,7 @@ a:hover {
 .stat-number {
     font-size: 2rem;
     font-weight: 800;
-    color: #f3c3e8;
+    color: var(--accent-pink);
     margin-bottom: 0.2rem;
 }
 
@@ -565,34 +549,23 @@ a:hover {
     letter-spacing: 1px;
 }
 
-.about-subtitle-wrapper {
-    margin-bottom: 1.5rem;
-}
+.about-subtitle-wrapper { margin-bottom: 1.5rem; }
 
 .about-subtitle {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #ffffff;
+    color: var(--text-white);
 }
 
 .feature-card {
-    background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 16px;
     padding: 1.5rem;
     display: flex;
     gap: 1.2rem;
     height: 100%;
-    transition: transform 0.3s ease, border-color 0.3s ease;
-}
-
-.feature-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.2);
 }
 
 .feature-icon {
-    color: #10b981;
+    color: var(--accent-emerald);
     font-size: 1.8rem;
     line-height: 1;
 }
@@ -600,19 +573,281 @@ a:hover {
 .feature-title {
     font-size: 1.1rem;
     font-weight: 700;
-    color: #ffffff;
+    color: var(--text-white);
     margin-bottom: 0.5rem;
 }
 
 .feature-text {
     font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--text-muted);
     margin: 0;
     line-height: 1.5;
 }
 
 /* ==========================================================================
-   7. MEDIA QUERIES (RESPONSIVE)
+   7. SECCIÓN EDUCACIÓN (#THREE)
+   ========================================================================== */
+
+.edu-container {
+    padding: 1rem 0;
+}
+
+.edu-header {
+    text-align: left;
+}
+
+.edu-block {
+    margin-bottom: 3.5rem;
+}
+
+.edu-section-subtitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+}
+
+.edu-grid-academic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+
+.academic-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-left: 3px solid var(--accent-emerald);
+    border-radius: 12px;
+    padding: 1.8rem;
+    transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.academic-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.2);
+    border-left-color: var(--accent-emerald);
+}
+
+.academic-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: 0.4rem;
+}
+
+.academic-card-institution {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: var(--accent-emerald);
+    margin-bottom: 1.2rem;
+}
+
+.academic-card-date {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    display: block;
+}
+
+.edu-grid-certs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.cert-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.cert-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--glass-border-hover);
+}
+
+.cert-img-wrapper {
+    width: 100%;
+    height: 140px;
+    background-color: rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    overflow: hidden;
+}
+
+.cert-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.cert-body {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.cert-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-white);
+    margin-bottom: 0.4rem;
+}
+
+.cert-issuer {
+    font-size: 0.82rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 1rem;
+}
+
+.cert-badge {
+    align-self: flex-start;
+    background: rgba(16, 185, 129, 0.15);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    color: var(--accent-emerald-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+}
+
+.cert-link {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent-emerald);
+    margin-top: auto;
+    display: inline-block;
+}
+
+.cert-link:hover {
+    color: var(--accent-emerald-light);
+}
+
+/* ==========================================================================
+   8. SECCIÓN SKILLS (#FOUR)
+   ========================================================================== */
+ 
+#four {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-accent-dark);
+}  
+
+.tech-category-title,
+.soft-brain-icon,
+.contact-subtitle,
+.contact-icon {
+    color: var(--accent-pink);
+}
+
+#four .card-body i,
+#four .card i {
+    width: 20px;
+    text-align: center;
+}
+
+/* Colores Íconos Tecnológicos */
+.icon-html { color: #e34f26; }
+.icon-css { color: #1572b6; }
+.icon-js { color: #f7df1e; }
+.icon-bootstrap { color: #7952b3; }
+.icon-java { color: #5382a1; }
+.icon-spring { color: #6db33f; }
+.icon-mysql { color: #00758f; }
+.icon-git { color: #f05032; }
+.icon-github, .icon-next { color: var(--text-white); }
+.icon-vscode { color: #007acc; }
+.icon-intellij { color: #fe315d; }
+.icon-react { color: #61dafb; }
+.icon-ts { color: #3178c6; }
+
+/* Soft Skills Tags */
+.soft-tag-transparent {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.05em;
+    padding: 0.85rem 1.4rem !important;
+    transition: all var(--transition-normal);
+}
+
+.soft-tag-transparent i {
+    color: var(--accent-pink);
+    font-size: 1.1rem;
+}
+
+.soft-tag-transparent:hover {
+    background-color: var(--glass-bg-hover) !important;
+    border-color: var(--accent-emerald) !important;
+    color: var(--text-white) !important;
+    transform: translateY(-2px);
+}
+
+.soft-tag-transparent:hover i {
+    color: var(--accent-emerald);
+}
+
+/* ==========================================================================
+   9. SECCIÓN CONTACTO
+   ========================================================================== */
+
+.contact-section-title {
+    color: var(--text-white);
+    letter-spacing: 0.15em;
+}
+
+.contact-card {
+    background-color: var(--glass-bg);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(5px);
+    transition: border-color var(--transition-normal);
+}
+
+.contact-card:hover {
+    border-color: var(--glass-border-hover);
+}
+
+.contact-link:hover {
+    color: var(--accent-pink) !important;
+}
+
+.custom-input {
+    background-color: var(--glass-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 8px !important;
+    color: var(--text-white) !important;
+    padding: 0.75rem 1rem !important;
+    backdrop-filter: blur(5px);
+    transition: border-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.custom-input:focus {
+    border-color: var(--accent-emerald) !important;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.2) !important;
+}
+
+.custom-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-subtitle {
+    letter-spacing: 0.1em;
+}
+
+/* ==========================================================================
+   10. MEDIA QUERIES (RESPONSIVE)
    ========================================================================== */
 
 @media screen and (max-width: 1280px) {
@@ -623,12 +858,10 @@ a:hover {
 
     #sidebar {
         height: 3.5em;
-        left: 0;
         line-height: 3.5em;
         overflow: hidden;
         padding: 0;
         text-align: center;
-        top: 0;
         width: 100%;
     }
 
@@ -674,329 +907,44 @@ a:hover {
 }
 
 /* ==========================================================================
-   8. SECCIÓN EDUCACIÓN (#THREE)
+   ESTILOS PROYECTOS EN DESARROLLO
    ========================================================================== */
 
-.edu-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1rem 0;
-}
-
-.edu-header {
-    margin-bottom: 2rem;
-    text-align: left;
-}
-
-.edu-title {
-    font-size: 2.2rem;
-    font-weight: 800;
-    color: #ffffff;
-    margin-bottom: 0.5rem;
-    display: inline-block;
-    position: relative;
-}
-
-.edu-title-bar {
-    display: block;
-    width: 40px;
-    height: 4px;
-    background: #10b981;
-    border-radius: 2px;
-    margin-top: 8px;
-}
-
-.edu-block {
-    margin-bottom: 3.5rem;
-}
-
-.edu-section-subtitle {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: rgba(255, 255, 255, 0.5);
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    margin-bottom: 1.5rem;
-}
-
-/* Grilla de Formación Académica */
-.edu-grid-academic {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 1.5rem;
-}
-
-.academic-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-left: 3px solid #10b981;
-    border-radius: 12px;
-    padding: 1.8rem;
-    transition: transform 0.3s ease, border-color 0.3s ease;
-}
-
-.academic-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.2);
-    border-left-color: #10b981;
-}
-
-.academic-card-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 0.4rem;
-}
-
-.academic-card-institution {
-    font-size: 0.95rem;
-    font-style: italic;
-    color: #10b981;
-    margin-bottom: 1.2rem;
-}
-
-.academic-card-date {
-    font-size: 0.85rem;
-    color: rgba(255, 255, 255, 0.6);
-    display: block;
-}
-
-/* Grilla de Certificados */
-.edu-grid-certs {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 1.5rem;
-}
-
-.cert-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 14px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.3s ease, border-color 0.3s ease;
-}
-
-.cert-card:hover {
-    transform: translateY(-4px);
-    border-color: rgba(255, 255, 255, 0.25);
-}
-
-.cert-img-wrapper {
-    width: 100%;
-    height: 140px;
-    background-color: rgba(0, 0, 0, 0.2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.5rem;
-    overflow: hidden;
-}
-
-.cert-img {
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
-    border-radius: 6px;
-}
-
-.cert-body {
-    padding: 1.2rem;
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-}
-
-.cert-title {
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: #ffffff;
-    margin-bottom: 0.4rem;
-}
-
-.cert-issuer {
-    font-size: 0.82rem;
-    color: rgba(255, 255, 255, 0.6);
-    margin-bottom: 1rem;
-}
-
-.cert-badge {
-    align-self: flex-start;
-    background: rgba(16, 185, 129, 0.15);
-    border: 1px solid rgba(16, 185, 129, 0.4);
-    color: #6ee7b7;
+/* Badge verde transparente con borde */
+.badge-in-progress {
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid var(--accent-emerald);
+    color: var(--accent-emerald-light);
     font-size: 0.75rem;
     font-weight: 700;
-    padding: 0.2rem 0.6rem;
+    padding: 0.3rem 0.8rem;
     border-radius: 50px;
-    margin-bottom: 1rem;
-}
-
-.cert-link {
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: #10b981;
-    margin-top: auto;
-    display: inline-block;
-}
-
-.cert-link:hover {
-    color: #6ee7b7;
-}
-
-/* ==========================================================================
-   9. ESTILOS SECCIÓN SKILLS (#FOUR)
-   ========================================================================== */
- 
-#four {
-    min-height: 100vh;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    background-color: #531741;
-}  
-/* Barra Verde del Título */
-.skills-title-bar {
-    width: 40px;
-    height: 4px;
-    background-color: #10b981;
+    gap: 0.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
 
-/* Subtítulos de Categoría (Rosa/Morado) */
-.tech-category-title {
-    color: #f3c3e8;
-}
-
-/* Colores de Íconos Tecnológicos */
-#four .card-body i,
-#four .card i {
-    width: 20px;
-    text-align: center;
-}
-
-.icon-html { color: #e34f26; }
-.icon-css { color: #1572b6; }
-.icon-js { color: #f7df1e; }
-.icon-bootstrap { color: #7952b3; }
-
-.icon-java { color: #5382a1; }
-.icon-spring { color: #6db33f; }
-.icon-mysql { color: #00758f; }
-
-.icon-git { color: #f05032; }
-.icon-github { color: #ffffff; }
-.icon-vscode { color: #007acc; }
-.icon-intellij { color: #fe315d; }
-
-.icon-react { color: #61dafb; }
-.icon-next { color: #ffffff; }
-.icon-ts { color: #3178c6; }
-
-/* Soft Skills */
-.soft-brain-icon {
-    color: #f3c3e8;
-}
-
-.soft-tag-transparent {
-    background-color: rgba(255, 255, 255, 0.08) !important;
-    border: 1px solid rgba(255, 255, 255, 0.25) !important;
-    color: rgba(255, 255, 255, 0.9) !important;
-    font-size: 0.95rem !important;
-    letter-spacing: 0.05em;
-    padding: 0.85rem 1.4rem !important;
-    transition: all 0.3s ease;
-}
-
-.soft-tag-transparent i {
-    color: #f3c3e8;
-    font-size: 1.1rem;
-}
-
-.soft-tag-transparent:hover {
-    background-color: rgba(255, 255, 255, 0.15) !important;
-    border-color: #10b981 !important;
-    color: #ffffff !important;
-    transform: translateY(-2px);
-}
-
-.soft-tag-transparent:hover i {
-    color: #10b981;
-}
-
-/* ==========================================================================
-   SECCIÓN CONTACTO (CARDS TRANSPARENTES + ESTILO SOFT SKILLS)
-   ========================================================================== */
-
-.contact-section-title {
-    color: #ffffff;
-    letter-spacing: 0.15em;
-}
-
-/* Tarjetas Transparentes de Información */
-.contact-card {
-    background-color: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    backdrop-filter: blur(5px);
-    transition: border-color 0.3s ease;
-}
-
-.contact-card:hover {
-    border-color: rgba(255, 255, 255, 0.25);
-}
-
-.contact-icon {
-    color: #f3c3e8;
-    font-size: 1.1rem;
-}
-
-.contact-link:hover {
-    color: #f3c3e8 !important;
-}
-
-/* Inputs del Formulario Transparentes */
-.custom-input {
-    background-color: rgba(255, 255, 255, 0.04) !important;
-    border: 1px solid rgba(255, 255, 255, 0.15) !important;
-    border-radius: 8px !important;
-    color: #ffffff !important;
-    padding: 0.75rem 1rem !important;
-    backdrop-filter: blur(5px);
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.custom-input:focus {
-    border-color: #10b981 !important;
-    box-shadow: 0 0 10px rgba(16, 185, 129, 0.2) !important;
-}
-
-.custom-input::placeholder {
-    color: rgba(255, 255, 255, 0.4);
-}
-
-/* Título Principal estilo Skills */
-.contact-header {
-    margin-bottom: 2.5rem;
-}
-
-.contact-title {
-    font-size: 2.2rem;
-    font-weight: 800;
-    color: #ffffff;
-    margin-bottom: 0.5rem;
+/* Animación de rotación continua del engrane */
+.spin-icon {
     display: inline-block;
+    animation: spin 3s linear infinite;
+    transform-origin: center;
 }
 
-.contact-title-bar {
-    display: block;
-    width: 40px;
-    height: 4px;
-    background: #10b981;
-    border-radius: 2px;
-    margin-top: 4px;
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
 }
 
-/* Subtítulos de cada columna */
-.contact-subtitle {
-    color: #f3c3e8;
-    letter-spacing: 0.1em;
+/* Texto alineado a la izquierda al estilo del enlace "Código fuente" */
+.in-progress-text {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-white);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    opacity: 0.9;
 }
